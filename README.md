@@ -10,7 +10,7 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Viết bè đệm MIDI
 ![VST3 64-bit](https://img.shields.io/badge/VST3-64--bit-0a1122)
 ![Miễn phí](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-00b8c4)
 
-### [⬇ Tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)
+### [⬇ Tải từ GitHub](https://github.com/eth0326/eth-chord/releases/latest) &nbsp;·&nbsp; [⬇ Tải từ Google Drive](https://drive.google.com/drive/folders/1BN5Aym9Re-5EFFTPXD--TkM_yQEcZjgq)
 
 [Tải về](#tải-về) · [Cài đặt](#cài-đặt) · [Cách dùng](#cách-dùng) · [Cập nhật](#cập-nhật) · [Hỏi đáp](#hỏi-đáp) · [Liên hệ](#liên-hệ)
 
@@ -36,6 +36,10 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Viết bè đệm MIDI
 
 ## Tải về
 
+Chọn một trong hai cách, plugin như nhau.
+
+### Cách 1: GitHub
+
 Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**.
 
 | File | Cần tải? | Dùng để làm gì |
@@ -45,8 +49,14 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 | `update.json` | ❌ | Cho plugin biết có bản mới |
 | `Source code` | ❌ | GitHub tự thêm, không có plugin bên trong |
 
+### Cách 2: Google Drive
+
+1. Mở **[thư mục Google Drive](https://drive.google.com/drive/folders/1BN5Aym9Re-5EFFTPXD--TkM_yQEcZjgq)** và tải file `ETH.Chord-x.x.x.zip`. Drive báo file quá lớn để quét virus thì bấm **Vẫn tải xuống**.
+2. Giải nén file zip.
+3. Chạy file có chữ **Setup** bên trong. Bỏ qua file có chữ **Update**.
+
 > [!IMPORTANT]
-> Chỉ tải ETH.Chord từ trang này. Đừng chạy file cài do người khác gửi lại.
+> Chỉ tải ETH.Chord từ hai link ở trang này. Đừng chạy file cài do người khác gửi lại.
 
 ### Yêu cầu
 
