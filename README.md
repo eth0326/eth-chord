@@ -3,7 +3,7 @@
 <img src="images/banner.png" alt="ETH.Chord" width="100%">
 
 **Plugin VST3 miễn phí cho FL Studio**<br>
-Tìm hợp âm · Tách giọng hát và nhạc nền · Viết bè đệm MIDI
+Tìm hợp âm · Tách giọng hát và nhạc nền · Lấy melody thành MIDI
 
 [![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
@@ -30,7 +30,10 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Viết bè đệm MIDI
 | **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone, hợp âm từng ô nhịp và bố cục bài |
 | **Kéo thả MIDI** | Kéo hợp âm cả bài, một đoạn hoặc một ô thẳng vào FL Studio, dạng khối hoặc rải |
 | **Tách nhạc** | Tách riêng giọng hát và nhạc nền, nghe thử rồi kéo vào Playlist |
-| **Viết bè đệm** | Tạo bè MIDI theo hợp âm cho Saxophone, Flute, Piano và Violin |
+| **Melody** | Ghi lại giai điệu giọng hát, hoặc viết bè đệm theo hợp âm, cho Saxophone, Flute, Piano và Violin |
+| **Danh sách nhạc** | Chọn thư mục nhạc rồi bấm bài ngay trên plugin, bài đã phân tích có sẵn tempo, tone và thời gian |
+| **Lịch sử bài hát** | Bài đã phân tích được lưu lại kèm BPM và tone, bấm vào là dùng ngay ở project khác |
+| **Sửa tempo và tone** | Máy đo sai thì sửa ngay trên plugin, hợp âm tự tìm lại theo |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
 | **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
 
@@ -88,7 +91,11 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 2. Đặt tempo của FL Studio bằng tempo plugin hiện ra.
 3. Giữ chuột vào nút **Hợp âm** hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
 
-Hợp âm do máy nhận diện nên có thể sai: bấm chuột phải vào ô để sửa. Tempo bị gấp đôi hoặc chậm một nửa thì bấm **÷2** hoặc **×2**.
+Máy nhận diện có thể sai, bạn sửa được ngay:
+
+- **Tempo:** bấm vào số tempo và gõ số đúng. Bị gấp đôi hoặc chậm một nửa thì bấm **÷2** hoặc **×2**.
+- **Tone:** chọn tone đúng trong danh sách, hợp âm sẽ được tìm lại theo tone đó.
+- **Từng hợp âm:** bấm chuột phải vào ô hợp âm.
 
 ### Tách giọng hát và nhạc nền
 
@@ -96,12 +103,13 @@ Hợp âm do máy nhận diện nên có thể sai: bấm chuột phải vào ô
 2. Bấm biểu tượng loa để nghe riêng từng phần.
 3. Kéo nút **Vocal** hoặc **Instrument** vào Playlist.
 
-File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`.
+File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`, đổi được trong **Cài đặt**.
 
-### Viết bè đệm
+### Melody
 
-1. Chọn nhạc cụ.
-2. Kéo nút **Bè đệm** vào FL Studio. Chưa ưng thì bấm **Viết lại**.
+1. Chọn **Theo giọng hát** để lấy giai điệu ca sĩ hát (cần tách vocal trước; chọn **Đơn giản** nếu muốn ít nốt, gọn theo nhịp), hoặc **Theo hợp âm** để plugin viết bè đệm.
+2. Chọn nhạc cụ, bấm biểu tượng loa để nghe thử.
+3. Kéo nút **Melody cả bài** hoặc **Melody** của từng đoạn vào FL Studio. Bè theo hợp âm chưa ưng thì bấm **Viết lại**.
 
 Plugin chỉ tạo nốt MIDI, tiếng nhạc cụ là do bạn chọn trong FL Studio.
 
@@ -111,7 +119,7 @@ Hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.txt` ở thư m�
 
 | Bạn đang dùng | Cách cập nhật |
 |---|---|
-| **Bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio |
+| **Bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio và load lại plugin |
 | **Bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
 
 ## Hỏi đáp
