@@ -1,7 +1,149 @@
-# ETH.Chord
+<div align="center">
 
-Plugin VST3 miễn phí cho FL Studio (Windows 10/11, 64-bit): tìm hợp âm, tách giọng hát, viết bè đệm.
+<img src="images/banner.png" alt="ETH.Chord" width="100%">
 
-**[Tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**: chọn file `ETH.Chord-Setup-....exe`, đóng FL Studio rồi chạy file đó.
+**Plugin VST3 miễn phí cho FL Studio**<br>
+Tìm hợp âm · Tách giọng hát và nhạc nền · Viết bè đệm MIDI
 
-Từ bản 0.2.0, plugin tự báo khi có bản mới và cập nhật ngay trong FL Studio.
+[![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
+![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
+![VST3 64-bit](https://img.shields.io/badge/VST3-64--bit-0a1122)
+![Miễn phí](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-00b8c4)
+
+### [⬇ Tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)
+
+[Tải về](#tải-về) · [Cài đặt](#cài-đặt) · [Cách dùng](#cách-dùng) · [Cập nhật](#cập-nhật) · [Hỏi đáp](#hỏi-đáp) · [Liên hệ](#liên-hệ)
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/giao-dien-toi.png">
+  <img src="images/giao-dien-sang.png" alt="Giao diện ETH.Chord sau khi phân tích một bài hát">
+</picture>
+
+## Tính năng
+
+| | |
+|---|---|
+| **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone, hợp âm từng ô nhịp và bố cục bài |
+| **Kéo thả MIDI** | Kéo hợp âm cả bài, một đoạn hoặc một ô thẳng vào FL Studio, dạng khối hoặc rải |
+| **Tách nhạc** | Tách riêng giọng hát và nhạc nền, nghe thử rồi kéo vào Playlist |
+| **Viết bè đệm** | Tạo bè MIDI theo hợp âm cho Saxophone, Flute, Piano và Violin |
+| **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
+| **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
+
+## Tải về
+
+Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**.
+
+| File | Cần tải? | Dùng để làm gì |
+|---|:---:|---|
+| **`ETH.Chord-Setup-x.x.x.exe`** | ✅ | **Bộ cài đầy đủ**, khoảng 130 MB |
+| `ETH.Chord-Update-x.x.x.exe` | ❌ | Plugin tự tải khi bạn bấm "Cập nhật" |
+| `update.json` | ❌ | Cho plugin biết có bản mới |
+| `Source code` | ❌ | GitHub tự thêm, không có plugin bên trong |
+
+> [!IMPORTANT]
+> Chỉ tải ETH.Chord từ trang này. Đừng chạy file cài do người khác gửi lại.
+
+### Yêu cầu
+
+- Windows 10 hoặc 11, 64-bit (chưa có bản cho Mac)
+- FL Studio 64-bit
+- Khoảng 200 MB ổ đĩa trống
+- Khoảng 1,5 GB RAM còn trống khi tách nhạc
+
+## Cài đặt
+
+1. Lưu project rồi **đóng FL Studio**.
+2. Chạy file **Setup** vừa tải. Windows hỏi quyền thì bấm **Yes**.
+3. Chọn nơi cài. Muốn cài vào ổ khác, bấm **Chọn thư mục**.
+4. Bấm **Tiếp tục**, **Cài đặt**, rồi **Hoàn tất**.
+5. Mở FL Studio, vào **Options > Manage plugins** và bấm **Find installed plugins**.
+6. Tìm **ETH.Chord** trong danh sách rồi thêm vào Channel Rack.
+
+> [!NOTE]
+> Nếu Windows hiện bảng xanh **"Windows protected your PC"**, bấm **More info** rồi **Run anyway**. Bảng này hiện vì file cài chưa có chữ ký số.
+
+> [!TIP]
+> Khi cài vào ổ khác, file plugin nhỏ (khoảng 10 MB) vẫn nằm ở ổ C để FL Studio tự tìm thấy. Phần nặng nằm ở ổ bạn chọn.
+
+## Cách dùng
+
+### Tìm hợp âm
+
+1. Kéo file **mp3** hoặc **wav** thả vào plugin. Bài dài tối đa 20 phút.
+2. Đặt tempo của FL Studio bằng tempo plugin hiện ra.
+3. Giữ chuột vào nút **Hợp âm** hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
+
+Hợp âm do máy nhận diện nên có thể sai: bấm chuột phải vào ô để sửa. Tempo bị gấp đôi hoặc chậm một nửa thì bấm **÷2** hoặc **×2**.
+
+### Tách giọng hát và nhạc nền
+
+1. Bấm **Tách vocal / instrument**. Có thể mất vài phút, tùy máy và độ dài bài.
+2. Bấm biểu tượng loa để nghe riêng từng phần.
+3. Kéo nút **Vocal** hoặc **Instrument** vào Playlist.
+
+File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`.
+
+### Viết bè đệm
+
+1. Chọn nhạc cụ.
+2. Kéo nút **Bè đệm** vào FL Studio. Chưa ưng thì bấm **Viết lại**.
+
+Plugin chỉ tạo nốt MIDI, tiếng nhạc cụ là do bạn chọn trong FL Studio.
+
+Hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.txt` ở thư mục cài đặt.
+
+## Cập nhật
+
+| Bạn đang dùng | Cách cập nhật |
+|---|---|
+| **Bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio |
+| **Bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
+
+## Hỏi đáp
+
+<details>
+<summary><b>Không thấy plugin trong FL Studio?</b></summary><br>
+
+Quét lại bằng **Find installed plugins** và kiểm tra bạn đang dùng FL Studio 64-bit.
+</details>
+
+<details>
+<summary><b>Plugin báo thiếu file tách nhạc?</b></summary><br>
+
+Chạy lại bộ cài **Setup**. Lỗi này cũng xảy ra khi bạn cài vào ổ rời mà chưa cắm ổ đó.
+</details>
+
+<details>
+<summary><b>Không tách được nhạc?</b></summary><br>
+
+Đóng bớt phần mềm khác cho đỡ tốn RAM rồi thử lại.
+</details>
+
+<details>
+<summary><b>Muốn chuyển plugin sang ổ khác?</b></summary><br>
+
+Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ tự được dọn.
+</details>
+
+<details>
+<summary><b>Plugin có cần mạng không?</b></summary><br>
+
+Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+</details>
+
+<details>
+<summary><b>Gỡ cài đặt thế nào?</b></summary><br>
+
+Vào **Settings > Apps** của Windows, tìm **ETH.Chord** rồi chọn **Uninstall**.
+</details>
+
+## Liên hệ
+
+[TikTok](https://www.tiktok.com/@ethhhh0326) · [YouTube](https://www.youtube.com/@eth0326) · [SoundCloud](https://soundcloud.com/justentthen)
+
+<div align="center"><sub>Làm bởi ETH, miễn phí cho cộng đồng.</sub></div>
