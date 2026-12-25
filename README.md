@@ -36,10 +36,7 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Phân tích và tạo m
 | **Tạo Melody** | Vẽ nốt, gõ tên hợp âm hoặc mở file MIDI, plugin viết melody cho Sáo, Piano, Saxophone hoặc Violin |
 | **Thư viện** | Bài đã phân tích được lưu lại kèm tempo và tone, bấm vào là dùng ngay ở project khác |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
-| **Tự cập nhật** | Trên Windows, có bản mới là plugin báo, bấm một nút để cập nhật |
-
-> [!NOTE]
-> Trang này viết theo bản 0.4.0 cho Windows. Bản Mac hiện là 0.3.4, chưa có giao diện mới, tab Melody và kiểu Piano, Guitar.
+| **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
 
 ### Phân tích Melody
 
@@ -55,14 +52,14 @@ Nên tải từ GitHub để có bản mới nhất. Bản trên Google Drive c�
 
 ### Cách 1: GitHub
 
-Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**. Máy Mac thì tải theo link trong bảng.
+Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**: máy Windows chọn file `.exe`, máy Mac chọn file `.pkg`.
 
 | File | Cần tải? | Dùng để làm gì |
 |---|:---:|---|
 | **`ETH.Chord-Setup-x.x.x.exe`** | ✅ Windows | **Bộ cài cho Windows**, khoảng 130 MB |
-| **[`ETH.Chord-Setup-0.3.4-mac-arm64.pkg`](https://github.com/eth0326/eth-chord/releases/download/v0.3.4/ETH.Chord-Setup-0.3.4-mac-arm64.pkg)** | ✅ Mac | **Bộ cài cho Mac**, khoảng 160 MB |
-| `ETH.Chord-Update-x.x.x.exe` | ❌ | Plugin trên Windows tự tải khi bạn bấm "Cập nhật" |
-| `update.json` | ❌ | Cho plugin biết có bản mới |
+| **`ETH.Chord-Setup-x.x.x-mac-arm64.pkg`** | ✅ Mac | **Bộ cài cho Mac**, khoảng 160 MB |
+| `ETH.Chord-Update-x.x.x.exe`, `ETH.Chord-Update-x.x.x-mac-arm64.pkg` | ❌ | Plugin tự tải khi bạn bấm "Cập nhật" |
+| `update.json`, `update-mac.json` | ❌ | Cho plugin biết có bản mới |
 | `Source code` | ❌ | GitHub tự thêm, không có plugin bên trong |
 
 ### Cách 2: Google Drive (chỉ có bản Windows)
@@ -158,7 +155,8 @@ Trên Windows, hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.t
 |---|---|
 | **Windows, bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio và load lại plugin |
 | **Windows, bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
-| **Mac** | Chưa có tự cập nhật. Bản mới nhất cho Mac là [0.3.4](https://github.com/eth0326/eth-chord/releases/download/v0.3.4/ETH.Chord-Setup-0.3.4-mac-arm64.pkg), tải về và cài đè lên |
+| **Mac, bản 0.4.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, nhập mật khẩu máy Mac khi được hỏi, rồi mở lại FL Studio và load lại plugin |
+| **Mac, bản 0.3.4** | Tải bộ cài **Setup** cho Mac mới nhất và cài đè lên một lần, từ đó plugin tự cập nhật được |
 
 ## Hỏi đáp
 
@@ -189,7 +187,7 @@ Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ t�
 <details>
 <summary><b>Plugin có cần mạng không?</b></summary><br>
 
-Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Bản Windows chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
 </details>
 
 <details>
