@@ -3,7 +3,7 @@
 <img src="images/banner.png" alt="ETH.Chord" width="100%">
 
 **Plugin VST3 miễn phí cho FL Studio, chạy trên Windows và Mac**<br>
-Tìm hợp âm · Tách giọng hát và nhạc nền · Lấy melody thành MIDI
+Tìm hợp âm · Tách giọng hát và nhạc nền · Phân tích và tạo melody
 
 [![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
@@ -28,28 +28,39 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Lấy melody thành MID
 
 | | |
 |---|---|
-| **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone, hợp âm từng ô nhịp và bố cục bài |
-| **Kéo thả MIDI** | Kéo hợp âm cả bài, một đoạn hoặc một ô thẳng vào FL Studio, dạng khối hoặc rải |
+| **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone và hợp âm từng ô nhịp, chia thành phần Vocal (có lời) và Instrumental (không lời) |
+| **Kiểu Piano và Guitar** | Kéo hợp âm cả bài, một phần hoặc một ô thẳng vào FL Studio. Bật thêm **Bass tay trái** cho Piano, **Điệu quạt** cho Guitar |
 | **Tách nhạc** | Tách riêng giọng hát và nhạc nền, nghe thử rồi kéo vào Playlist |
-| **Melody** | Ghi lại giai điệu giọng hát, hoặc viết bè đệm theo hợp âm, cho Saxophone, Flute, Piano và Violin |
-| **Danh sách nhạc** | Chọn thư mục nhạc rồi bấm bài ngay trên plugin, bài đã phân tích có sẵn tempo, tone và thời gian |
-| **Lịch sử bài hát** | Bài đã phân tích được lưu lại kèm BPM và tone, bấm vào là dùng ngay ở project khác |
-| **Sửa tempo và tone** | Máy đo sai thì sửa ngay trên plugin, hợp âm tự tìm lại theo |
+| **Vocal Melody** | Ghi lại giai điệu ca sĩ hát thành MIDI |
+| **Phân tích Melody** | Thả loop hoặc sample ngắn, plugin tìm nốt để bạn sửa trên piano roll rồi kéo MIDI ra |
+| **Tạo Melody** | Vẽ nốt, gõ tên hợp âm hoặc mở file MIDI, plugin viết melody cho Sáo, Piano, Saxophone hoặc Violin |
+| **Thư viện** | Bài đã phân tích được lưu lại kèm tempo và tone, bấm vào là dùng ngay ở project khác |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
 | **Tự cập nhật** | Trên Windows, có bản mới là plugin báo, bấm một nút để cập nhật |
 
+> [!NOTE]
+> Trang này viết theo bản 0.4.0 cho Windows. Bản Mac hiện là 0.3.4, chưa có giao diện mới, tab Melody và kiểu Piano, Guitar.
+
+### Phân tích Melody
+
+<img src="images/phan-tich-melody.png" alt="Các nốt tìm được trong một đoạn âm thanh ngắn">
+
+### Tạo Melody
+
+<img src="images/tao-melody.png" alt="Melody được viết theo hợp âm Am F C G">
+
 ## Tải về
 
-Chọn một trong hai cách, plugin như nhau.
+Nên tải từ GitHub để có bản mới nhất. Bản trên Google Drive có thể cập nhật chậm hơn.
 
 ### Cách 1: GitHub
 
-Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup** đúng với máy của bạn.
+Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**. Máy Mac thì tải theo link trong bảng.
 
 | File | Cần tải? | Dùng để làm gì |
 |---|:---:|---|
 | **`ETH.Chord-Setup-x.x.x.exe`** | ✅ Windows | **Bộ cài cho Windows**, khoảng 130 MB |
-| **`ETH.Chord-Setup-x.x.x-mac-arm64.pkg`** | ✅ Mac | **Bộ cài cho Mac**, khoảng 160 MB |
+| **[`ETH.Chord-Setup-0.3.4-mac-arm64.pkg`](https://github.com/eth0326/eth-chord/releases/download/v0.3.4/ETH.Chord-Setup-0.3.4-mac-arm64.pkg)** | ✅ Mac | **Bộ cài cho Mac**, khoảng 160 MB |
 | `ETH.Chord-Update-x.x.x.exe` | ❌ | Plugin trên Windows tự tải khi bạn bấm "Cập nhật" |
 | `update.json` | ❌ | Cho plugin biết có bản mới |
 | `Source code` | ❌ | GitHub tự thêm, không có plugin bên trong |
@@ -104,29 +115,38 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 
 ### Tìm hợp âm
 
-1. Kéo file **mp3** hoặc **wav** thả vào plugin. Bài dài tối đa 20 phút.
+1. Vào tab **Hợp âm**, kéo file **mp3** hoặc **wav** thả vào. Bài dài tối đa 20 phút.
 2. Đặt tempo của FL Studio bằng tempo plugin hiện ra.
-3. Giữ chuột vào nút **Hợp âm** hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
+3. Chọn **Piano** hoặc **Guitar**. Muốn dày hơn thì bật **Bass tay trái** hoặc **Điệu quạt**.
+4. Giữ chuột vào nút **Kéo hợp âm cả bài**, nút **Hợp âm** của từng phần hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
 
 Máy nhận diện có thể sai, bạn sửa được ngay:
 
 - **Tempo:** bấm vào số tempo và gõ số đúng. Bị gấp đôi hoặc chậm một nửa thì bấm **÷2** hoặc **×2**.
 - **Tone:** chọn tone đúng trong danh sách, hợp âm sẽ được tìm lại theo tone đó.
-- **Từng hợp âm:** bấm chuột phải vào ô hợp âm.
+- **Từng hợp âm:** bấm chuột phải vào ô hợp âm. Ở đây cũng chuyển được phần Vocal và Instrumental.
 
-### Tách giọng hát và nhạc nền
+### Tách giọng hát và lấy Vocal Melody
 
-1. Bấm **Tách vocal / instrument**. Có thể mất vài phút, tùy máy và độ dài bài.
-2. Bấm biểu tượng loa để nghe riêng từng phần.
-3. Kéo nút **Vocal** hoặc **Instrument** vào Playlist.
+1. Bấm **Tách vocal**. Có thể mất vài phút, tùy máy và độ dài bài.
+2. Chọn **Bài gốc**, **Vocal** hoặc **Instrumental** để nghe từng phần.
+3. Kéo nút **Audio** vào Playlist để lấy file âm thanh.
+4. Kéo nút **Kéo Vocal Melody** để lấy giai điệu ca sĩ hát. Muốn ít nốt hơn thì chọn **Đơn giản**.
 
-File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`, đổi được trong **Cài đặt**.
+File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`, đổi được trong **Cài đặt > Hệ thống**.
 
-### Melody
+### Phân tích Melody
 
-1. Chọn **Theo giọng hát** để lấy giai điệu ca sĩ hát (cần tách vocal trước; chọn **Đơn giản** nếu muốn ít nốt, gọn theo nhịp), hoặc **Theo hợp âm** để plugin viết bè đệm.
-2. Chọn nhạc cụ, bấm biểu tượng loa để nghe thử.
-3. Kéo nút **Melody cả bài** hoặc **Melody** của từng đoạn vào FL Studio. Bè theo hợp âm chưa ưng thì bấm **Viết lại**.
+1. Vào **Melody > Phân tích Melody**, thả loop hoặc sample dài tối đa 2 phút.
+2. Chọn **Một giọng** cho lead, bass, tiếng hát, hoặc **Nhiều nốt** cho hợp âm. Nhiều nốt dễ thừa hoặc thiếu nốt hơn.
+3. Nghe **Gốc**, **MIDI** hoặc **Cả hai** để so sánh, sửa nốt nếu cần.
+4. Kéo nút **Kéo MIDI** vào FL Studio.
+
+### Tạo Melody
+
+1. Vào **Melody > Tạo Melody**, đưa hợp âm vào: vẽ nốt, gõ tên hợp âm (ví dụ `C#m A E B`), bấm **Chèn hợp âm** hoặc **Mở MIDI**.
+2. Chọn nhạc cụ rồi bấm **Tạo melody**. Chưa ưng thì bấm **Tạo lại**.
+3. Kéo nút **Kéo Melody** vào FL Studio.
 
 Plugin chỉ tạo nốt MIDI, tiếng nhạc cụ là do bạn chọn trong FL Studio.
 
@@ -138,7 +158,7 @@ Trên Windows, hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.t
 |---|---|
 | **Windows, bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio và load lại plugin |
 | **Windows, bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
-| **Mac** | Chưa có tự cập nhật. Tải file **`.pkg`** mới nhất và cài đè lên |
+| **Mac** | Chưa có tự cập nhật. Bản mới nhất cho Mac là [0.3.4](https://github.com/eth0326/eth-chord/releases/download/v0.3.4/ETH.Chord-Setup-0.3.4-mac-arm64.pkg), tải về và cài đè lên |
 
 ## Hỏi đáp
 
@@ -181,6 +201,6 @@ Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Bản 
 
 ## Liên hệ
 
-[TikTok](https://www.tiktok.com/@ethhhh0326) · [YouTube](https://www.youtube.com/@eth0326) · [SoundCloud](https://soundcloud.com/justentthen)
+[Group Zalo](https://zalo.me/g/by42kdcvtp0j9p3uhptu) · [TikTok](https://www.tiktok.com/@ethhhh0326) · [YouTube](https://www.youtube.com/@eth0326) · [SoundCloud](https://soundcloud.com/justentthen)
 
 <div align="center"><sub>Làm bởi ETH, miễn phí cho cộng đồng.</sub></div>
