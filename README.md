@@ -2,11 +2,12 @@
 
 <img src="images/banner.png" alt="ETH.Chord" width="100%">
 
-**Plugin VST3 miễn phí cho FL Studio**<br>
+**Plugin VST3 miễn phí cho FL Studio, chạy trên Windows và Mac**<br>
 Tìm hợp âm · Tách giọng hát và nhạc nền · Lấy melody thành MIDI
 
 [![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
+![macOS 14+ | Apple Silicon](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-0a1122)
 ![VST3 64-bit](https://img.shields.io/badge/VST3-64--bit-0a1122)
 ![Miễn phí](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-00b8c4)
 
@@ -35,7 +36,7 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Lấy melody thành MID
 | **Lịch sử bài hát** | Bài đã phân tích được lưu lại kèm BPM và tone, bấm vào là dùng ngay ở project khác |
 | **Sửa tempo và tone** | Máy đo sai thì sửa ngay trên plugin, hợp âm tự tìm lại theo |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
-| **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
+| **Tự cập nhật** | Trên Windows, có bản mới là plugin báo, bấm một nút để cập nhật |
 
 ## Tải về
 
@@ -43,16 +44,17 @@ Chọn một trong hai cách, plugin như nhau.
 
 ### Cách 1: GitHub
 
-Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup**.
+Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/releases/latest)**. Ở mục **Assets**, chỉ tải **một file có chữ Setup** đúng với máy của bạn.
 
 | File | Cần tải? | Dùng để làm gì |
 |---|:---:|---|
-| **`ETH.Chord-Setup-x.x.x.exe`** | ✅ | **Bộ cài đầy đủ**, khoảng 130 MB |
-| `ETH.Chord-Update-x.x.x.exe` | ❌ | Plugin tự tải khi bạn bấm "Cập nhật" |
+| **`ETH.Chord-Setup-x.x.x.exe`** | ✅ Windows | **Bộ cài cho Windows**, khoảng 130 MB |
+| **`ETH.Chord-Setup-x.x.x-mac-arm64.pkg`** | ✅ Mac | **Bộ cài cho Mac**, khoảng 160 MB |
+| `ETH.Chord-Update-x.x.x.exe` | ❌ | Plugin trên Windows tự tải khi bạn bấm "Cập nhật" |
 | `update.json` | ❌ | Cho plugin biết có bản mới |
 | `Source code` | ❌ | GitHub tự thêm, không có plugin bên trong |
 
-### Cách 2: Google Drive
+### Cách 2: Google Drive (chỉ có bản Windows)
 
 1. Mở **[thư mục Google Drive](https://drive.google.com/drive/folders/1BN5Aym9Re-5EFFTPXD--TkM_yQEcZjgq)** và tải file `ETH.Chord-x.x.x.zip`. Drive báo file quá lớn để quét virus thì bấm **Vẫn tải xuống**.
 2. Giải nén file zip.
@@ -63,12 +65,15 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 
 ### Yêu cầu
 
-- Windows 10 hoặc 11, 64-bit (chưa có bản cho Mac)
+- **Windows:** Windows 10 hoặc 11, 64-bit
+- **Mac:** macOS 14 trở lên, chip Apple (M1 trở lên). Không chạy trên Mac chip Intel
 - FL Studio 64-bit
 - Khoảng 200 MB ổ đĩa trống
 - Khoảng 1,5 GB RAM còn trống khi tách nhạc
 
 ## Cài đặt
+
+### Trên Windows
 
 1. Lưu project rồi **đóng FL Studio**.
 2. Chạy file **Setup** vừa tải. Windows hỏi quyền thì bấm **Yes**.
@@ -82,6 +87,18 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 
 > [!TIP]
 > Khi cài vào ổ khác, file plugin nhỏ (khoảng 10 MB) vẫn nằm ở ổ C để FL Studio tự tìm thấy. Phần nặng nằm ở ổ bạn chọn.
+
+### Trên Mac
+
+1. Lưu project rồi **đóng FL Studio**.
+2. Mở file **`.pkg`** vừa tải. macOS sẽ báo không kiểm tra được file, bấm **Xong (Done)**. Đừng bấm chuyển vào thùng rác.
+3. Vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật** (System Settings > Privacy & Security), kéo xuống dưới và bấm **Vẫn mở (Open Anyway)**.
+4. Làm theo bộ cài và nhập mật khẩu máy khi được hỏi.
+5. Mở FL Studio, vào **Options > Manage plugins** và bấm **Find installed plugins**.
+6. Tìm **ETH.Chord** trong danh sách rồi thêm vào Channel Rack.
+
+> [!NOTE]
+> macOS cảnh báo vì file cài chưa có chứng nhận trả phí của Apple.
 
 ## Cách dùng
 
@@ -113,14 +130,15 @@ File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo 
 
 Plugin chỉ tạo nốt MIDI, tiếng nhạc cụ là do bạn chọn trong FL Studio.
 
-Hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.txt` ở thư mục cài đặt.
+Trên Windows, hướng dẫn đầy đủ nằm trong file `HUONG-DAN-SU-DUNG.txt` ở thư mục cài đặt.
 
 ## Cập nhật
 
 | Bạn đang dùng | Cách cập nhật |
 |---|---|
-| **Bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio và load lại plugin |
-| **Bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
+| **Windows, bản 0.2.0 trở lên** | Mở plugin khi có mạng, bấm **Cập nhật** ở thanh thông báo, bấm **Yes** khi Windows hỏi, rồi mở lại FL Studio và load lại plugin |
+| **Windows, bản 0.1.9 trở về trước** | Tải bộ cài **Setup** mới nhất và cài đè lên, không cần gỡ bản cũ |
+| **Mac** | Chưa có tự cập nhật. Tải file **`.pkg`** mới nhất và cài đè lên |
 
 ## Hỏi đáp
 
@@ -151,13 +169,14 @@ Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ t�
 <details>
 <summary><b>Plugin có cần mạng không?</b></summary><br>
 
-Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Bản Windows chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
 </details>
 
 <details>
 <summary><b>Gỡ cài đặt thế nào?</b></summary><br>
 
-Vào **Settings > Apps** của Windows, tìm **ETH.Chord** rồi chọn **Uninstall**.
+**Windows:** vào **Settings > Apps**, tìm **ETH.Chord** rồi chọn **Uninstall**.<br>
+**Mac:** xóa `ETH.Chord.vst3` trong thư mục `/Library/Audio/Plug-Ins/VST3`.
 </details>
 
 ## Liên hệ
