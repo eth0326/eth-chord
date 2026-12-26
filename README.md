@@ -2,18 +2,18 @@
 
 <img src="images/banner.png" alt="ETH.Chord" width="100%">
 
-**Plugin VST3 miễn phí cho FL Studio, chạy trên Windows và Mac**<br>
-Tìm hợp âm · Tách giọng hát và nhạc nền · Phân tích và tạo melody
+**Plugin VST3 cho FL Studio, chạy trên Windows và Mac**<br>
+Tìm hợp âm · Tách giọng hát và nhạc nền · Xử lý vocal · Phân tích và tạo melody
 
 [![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
 ![macOS 14+ | Apple Silicon](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-0a1122)
 ![VST3 64-bit](https://img.shields.io/badge/VST3-64--bit-0a1122)
-![Miễn phí](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-00b8c4)
+![Miễn phí, có bản Premium](https://img.shields.io/badge/mi%E1%BB%85n%20ph%C3%AD-c%C3%B3%20b%E1%BA%A3n%20Premium-00b8c4)
 
 ### [⬇ Tải từ GitHub](https://github.com/eth0326/eth-chord/releases/latest) &nbsp;·&nbsp; [⬇ Tải từ Google Drive](https://drive.google.com/drive/folders/1BN5Aym9Re-5EFFTPXD--TkM_yQEcZjgq)
 
-[Tải về](#tải-về) · [Cài đặt](#cài-đặt) · [Cách dùng](#cách-dùng) · [Cập nhật](#cập-nhật) · [Hỏi đáp](#hỏi-đáp) · [Liên hệ](#liên-hệ)
+[Premium](#premium) · [Tải về](#tải-về) · [Cài đặt](#cài-đặt) · [Cách dùng](#cách-dùng) · [Cập nhật](#cập-nhật) · [Hỏi đáp](#hỏi-đáp) · [Liên hệ](#liên-hệ)
 
 </div>
 
@@ -31,12 +31,17 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Phân tích và tạo m
 | **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone và hợp âm từng ô nhịp, chia thành phần Vocal (có lời) và Instrumental (không lời) |
 | **Kiểu Piano và Guitar** | Kéo hợp âm cả bài, một phần hoặc một ô thẳng vào FL Studio. Bật thêm **Bass tay trái** cho Piano, **Điệu quạt** cho Guitar |
 | **Tách nhạc** | Tách riêng giọng hát và nhạc nền, nghe thử rồi kéo vào Playlist |
+| **Xử lý vocal** | De-noise, De-esser và Vocal Chain theo thể loại nhạc. Nghe thử miễn phí, dùng đầy đủ với [Premium](#premium) |
 | **Vocal Melody** | Ghi lại giai điệu ca sĩ hát thành MIDI |
 | **Phân tích Melody** | Thả loop hoặc sample ngắn, plugin tìm nốt để bạn sửa trên piano roll rồi kéo MIDI ra |
 | **Tạo Melody** | Vẽ nốt, gõ tên hợp âm hoặc mở file MIDI, plugin viết melody cho Sáo, Piano, Saxophone hoặc Violin |
 | **Thư viện** | Bài đã phân tích được lưu lại kèm tempo và tone, bấm vào là dùng ngay ở project khác |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
 | **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
+
+### Xử lý vocal
+
+<img src="images/xu-ly-vocal.png" alt="Bảng Xử lý vocal với De-noise, De-esser và Vocal Chain, bản Premium">
 
 ### Phân tích Melody
 
@@ -45,6 +50,30 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Phân tích và tạo m
 ### Tạo Melody
 
 <img src="images/tao-melody.png" alt="Melody được viết theo hợp âm Am F C G">
+
+## Premium
+
+Tìm hợp âm, tách nhạc, phân tích và tạo melody đều **miễn phí**. **ETH.Chord Premium** mở khóa toàn bộ phần xử lý vocal, giá **100.000đ, mua một lần, dùng lâu dài**.
+
+| | Miễn phí | Premium |
+|---|:---:|:---:|
+| Hợp âm, melody, tách vocal | ✅ | ✅ |
+| Nghe thử Vocal Chain: Pop, Ballad, Rap | ✅ | ✅ |
+| Nghe thử De-noise, De-esser tự động | ✅ | ✅ |
+| Kéo vocal đã xử lý vào FL Studio | – | ✅ |
+| Vocal Chain đủ 10 thể loại: Pop, Ballad, Rap, R&B, EDM, Vinahouse, Bolero, Lo-fi, Acoustic, Rock | – | ✅ |
+| Tự chỉnh De-noise, De-esser, Vocal Chain | – | ✅ |
+| Preset mới sau này | – | ✅ |
+| Tìm âm thanh giống trong máy | – | Đang phát triển |
+
+**Cách mua**
+
+1. Tách vocal một bài, bấm **Xử lý** ở hàng Vocal, rồi bấm **PREMIUM** và **Mua Premium**.
+2. Quét mã Zalo trong plugin, gửi **mã máy** hiện ở đó.
+3. Dán key nhận được vào plugin và bấm **Kích hoạt**. Không cần mạng khi kích hoạt.
+
+> [!NOTE]
+> Mỗi key dùng cho một máy. Cài lại plugin trên cùng máy thì dùng lại key cũ.
 
 ## Tải về
 
@@ -127,10 +156,18 @@ Máy nhận diện có thể sai, bạn sửa được ngay:
 
 1. Bấm **Tách vocal**. Có thể mất vài phút, tùy máy và độ dài bài.
 2. Chọn **Bài gốc**, **Vocal** hoặc **Instrumental** để nghe từng phần.
-3. Kéo nút **Audio** vào Playlist để lấy file âm thanh.
+3. Kéo nút **Kéo Vocal**, hoặc nút **Vocal**, **Instrumental** ở đầu mỗi phần, vào Playlist để lấy file âm thanh.
 4. Kéo nút **Kéo Vocal Melody** để lấy giai điệu ca sĩ hát. Muốn ít nốt hơn thì chọn **Đơn giản**.
 
 File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`, đổi được trong **Cài đặt > Hệ thống**.
+
+### Xử lý vocal
+
+1. Tách vocal xong, bấm **Xử lý** ở hàng Vocal.
+2. Bật **De-noise** để giảm tiếng xì, ù và nhạc còn sót, **De-esser** để giảm tiếng S, X, CH chói.
+3. Chọn thể loại nhạc trong **Vocal Chain**.
+4. Bấm **Nghe vocal**, đổi **Gốc** và **Đã xử lý** để so sánh.
+5. Với Premium, chỉnh các thanh theo ý bạn rồi kéo nút **Kéo Vocal đã xử lý** vào Playlist.
 
 ### Phân tích Melody
 
@@ -187,7 +224,13 @@ Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ t�
 <details>
 <summary><b>Plugin có cần mạng không?</b></summary><br>
 
-Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+Không. Phân tích, tách nhạc và xử lý vocal chạy hoàn toàn trên máy bạn, kích hoạt Premium cũng không cần mạng. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+</details>
+
+<details>
+<summary><b>Dán key Premium mà không kích hoạt được?</b></summary><br>
+
+Chép lại cả key, từ `ETHC-` đến hết, và kiểm tra mã máy bạn đã gửi đúng là của máy đang dùng. Vẫn không được thì nhắn qua Zalo.
 </details>
 
 <details>
@@ -201,4 +244,4 @@ Không. Phân tích và tách nhạc chạy hoàn toàn trên máy bạn. Plugin
 
 [Group Zalo](https://zalo.me/g/by42kdcvtp0j9p3uhptu) · [TikTok](https://www.tiktok.com/@ethhhh0326) · [YouTube](https://www.youtube.com/@eth0326) · [SoundCloud](https://soundcloud.com/justentthen)
 
-<div align="center"><sub>Làm bởi ETH, miễn phí cho cộng đồng.</sub></div>
+<div align="center"><sub>Làm bởi ETH. Vì cộng đồng mạnh mẽ.</sub></div>
