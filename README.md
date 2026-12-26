@@ -3,7 +3,7 @@
 <img src="images/banner.png" alt="ETH.Chord" width="100%">
 
 **Plugin VST3 cho FL Studio, chạy trên Windows và Mac**<br>
-Tìm hợp âm · Tách giọng hát và nhạc nền · Xử lý vocal · Phân tích và tạo melody
+Tìm hợp âm · Tách giọng hát và nhạc nền · Mixing vocal · Phân tích và tạo melody
 
 [![Phiên bản](https://img.shields.io/github/v/release/eth0326/eth-chord?label=phi%C3%AAn%20b%E1%BA%A3n&color=1a56ff)](https://github.com/eth0326/eth-chord/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1122)
@@ -19,29 +19,33 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Xử lý vocal · Phân
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/giao-dien-toi.png">
-  <img src="images/giao-dien-sang.png" alt="Giao diện ETH.Chord sau khi phân tích một bài hát">
-</picture>
+<img src="images/giao-dien-toi.png" alt="Giao diện ETH.Chord sau khi phân tích một bài hát" width="100%">
 
 ## Tính năng
 
 | | |
 |---|---|
 | **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone và hợp âm từng ô nhịp, chia thành phần Vocal (có lời) và Instrumental (không lời) |
-| **Kiểu Piano và Guitar** | Kéo hợp âm cả bài, một phần hoặc một ô thẳng vào FL Studio. Bật thêm **Bass tay trái** cho Piano, **Điệu quạt** cho Guitar |
+| **Kiểu Piano và Guitar** | Kéo hợp âm cả bài, một phần, một ô, hoặc từ một ô đến hết bài thẳng vào FL Studio. Bật thêm **Bass tay trái** cho Piano, **Điệu quạt** cho Guitar |
+| **Nghe thử hợp âm** | Nghe riêng hợp âm hoặc nghe kèm bài hát, ngay trong plugin |
+| **Dán hợp âm** | Có sẵn hợp âm trên mạng thì dán cả lời và hợp âm vào, plugin tự xếp vào phần Vocal. Cần [Premium](#premium) |
 | **Tách nhạc** | Tách riêng giọng hát và nhạc nền, nghe thử rồi kéo vào Playlist |
-| **Xử lý vocal** | De-noise, De-esser và Vocal Chain theo thể loại nhạc. Nghe thử miễn phí, dùng đầy đủ với [Premium](#premium) |
+| **Mixing Vocal** | De-noise, De-esser và Vocal Chain cho 10 thể loại nhạc. Dùng bài đã tách hoặc thả file vocal của bạn vào. Cần [Premium](#premium) |
 | **Vocal Melody** | Ghi lại giai điệu ca sĩ hát thành MIDI |
 | **Phân tích Melody** | Thả loop hoặc sample ngắn, plugin tìm nốt để bạn sửa trên piano roll rồi kéo MIDI ra |
 | **Tạo Melody** | Vẽ nốt, gõ tên hợp âm hoặc mở file MIDI, plugin viết melody cho Sáo, Piano, Saxophone hoặc Violin |
 | **Thư viện** | Bài đã phân tích được lưu lại kèm tempo và tone, bấm vào là dùng ngay ở project khác |
+| **Hoàn tác** | Sửa nhầm thì nhấn Ctrl+Z hoặc nút mũi tên cạnh Cài đặt, lùi được nhiều bước |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
 | **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
 
-### Xử lý vocal
+### Mixing Vocal
 
-<img src="images/xu-ly-vocal.png" alt="Bảng Xử lý vocal với De-noise, De-esser và Vocal Chain, bản Premium">
+<img src="images/mixing-vocal.png" alt="Tab Mixing Vocal với De-noise, De-esser và Vocal Chain, cần Premium" width="100%">
+
+### Dán hợp âm
+
+<img src="images/dan-hop-am.png" alt="Dán lời và hợp âm chép từ trang web, cần Premium" width="100%">
 
 ### Phân tích Melody
 
@@ -53,22 +57,22 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Xử lý vocal · Phân
 
 ## Premium
 
-Tìm hợp âm, tách nhạc, phân tích và tạo melody đều **miễn phí**. **ETH.Chord Premium** mở khóa toàn bộ phần xử lý vocal, giá **100.000đ, mua một lần, dùng lâu dài**.
+Tìm hợp âm, tách nhạc, phân tích và tạo melody đều **miễn phí**. **ETH.Chord Premium** mở khóa tab Mixing Vocal và Dán hợp âm, giá **100.000đ, mua một lần, dùng lâu dài**.
 
 | | Miễn phí | Premium |
 |---|:---:|:---:|
 | Hợp âm, melody, tách vocal | ✅ | ✅ |
-| Nghe thử Vocal Chain: Pop, Ballad, Rap | ✅ | ✅ |
-| Nghe thử De-noise, De-esser tự động | ✅ | ✅ |
-| Kéo vocal đã xử lý vào FL Studio | – | ✅ |
+| Nghe thử hợp âm, kéo hợp âm từ một ô, hoàn tác | ✅ | ✅ |
+| Dán hợp âm chép từ trang web | – | ✅ |
+| Mixing Vocal: De-noise, De-esser, tự động hoặc tự chỉnh | – | ✅ |
 | Vocal Chain đủ 10 thể loại: Pop, Ballad, Rap, R&B, EDM, Vinahouse, Bolero, Lo-fi, Acoustic, Rock | – | ✅ |
-| Tự chỉnh De-noise, De-esser, Vocal Chain | – | ✅ |
+| Kéo vocal đã xử lý vào FL Studio | – | ✅ |
 | Preset mới sau này | – | ✅ |
 | Tìm âm thanh giống trong máy | – | Đang phát triển |
 
 **Cách mua**
 
-1. Tách vocal một bài, bấm **Xử lý** ở hàng Vocal, rồi bấm **PREMIUM** và **Mua Premium**.
+1. Bấm tab **Mixing Vocal**, rồi bấm **Mua Premium**.
 2. Quét mã Zalo trong plugin, gửi **mã máy** hiện ở đó.
 3. Dán key nhận được vào plugin và bấm **Kích hoạt**. Không cần mạng khi kích hoạt.
 
@@ -103,7 +107,7 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 ### Yêu cầu
 
 - **Windows:** Windows 10 hoặc 11, 64-bit
-- **Mac:** macOS 14 trở lên, chip Apple (M1 trở lên). Không chạy trên Mac chip Intel
+- **Mac:** macOS 14 trở lên, chip Apple (M1 trở lên). Không chạy trên Mac chip Intel, hoặc khi FL Studio đang mở bằng Rosetta
 - FL Studio 64-bit
 - Khoảng 200 MB ổ đĩa trống
 - Khoảng 1,5 GB RAM còn trống khi tách nhạc
@@ -144,30 +148,36 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 1. Vào tab **Hợp âm**, kéo file **mp3** hoặc **wav** thả vào. Bài dài tối đa 20 phút.
 2. Đặt tempo của FL Studio bằng tempo plugin hiện ra.
 3. Chọn **Piano** hoặc **Guitar**. Muốn dày hơn thì bật **Bass tay trái** hoặc **Điệu quạt**.
-4. Giữ chuột vào nút **Kéo hợp âm cả bài**, nút **Hợp âm** của từng phần hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
+4. Giữ chuột vào nút **Kéo hợp âm cả bài**, nút **Kéo hợp âm** của từng phần hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
+5. Muốn lấy từ một ô đến hết bài thì kéo **dấu chấm** ở góc dưới bên phải của ô đó.
+
+Muốn nghe hợp âm trước khi kéo, chọn **Chỉ hợp âm** ở hàng **Đang nghe**, hoặc bật **Kèm hợp âm** để nghe cùng bài hát.
 
 Máy nhận diện có thể sai, bạn sửa được ngay:
 
 - **Tempo:** bấm vào số tempo và gõ số đúng. Bị gấp đôi hoặc chậm một nửa thì bấm **÷2** hoặc **×2**.
 - **Tone:** chọn tone đúng trong danh sách, hợp âm sẽ được tìm lại theo tone đó.
-- **Từng hợp âm:** bấm chuột phải vào ô hợp âm. Ở đây cũng chuyển được phần Vocal và Instrumental.
+- **Từng hợp âm:** bấm chuột phải vào ô hợp âm. Ở đây cũng nghe thử được ô đó, chuyển được phần Vocal và Instrumental.
+- **Sửa nhầm:** nhấn **Ctrl+Z** hoặc nút mũi tên cạnh **Cài đặt**.
+
+**Dán hợp âm (Premium):** bấm **Dán hợp âm**, dán cả lời và hợp âm chép từ trang web, rồi bấm **Khớp với bài hát**. Ô viền vàng là chỗ chưa chắc, bạn nghe lại giúp.
 
 ### Tách giọng hát và lấy Vocal Melody
 
 1. Bấm **Tách vocal**. Có thể mất vài phút, tùy máy và độ dài bài.
 2. Chọn **Bài gốc**, **Vocal** hoặc **Instrumental** để nghe từng phần.
-3. Kéo nút **Kéo Vocal**, hoặc nút **Vocal**, **Instrumental** ở đầu mỗi phần, vào Playlist để lấy file âm thanh.
+3. Kéo nút **Kéo Vocal** hoặc **Kéo Instrumental** ở hàng Vocal vào Playlist để lấy file âm thanh.
 4. Kéo nút **Kéo Vocal Melody** để lấy giai điệu ca sĩ hát. Muốn ít nốt hơn thì chọn **Đơn giản**.
 
-File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`, đổi được trong **Cài đặt > Hệ thống**.
+File đã tách chỉ được giữ lại khi bạn bấm **Lưu** hoặc kéo ra ngoài. File nằm trong `Documents\ETH.Chord`. Đổi nơi lưu trong **Cài đặt > Hệ thống**, trên Windows còn chọn được định dạng WAV hoặc MP3.
 
-### Xử lý vocal
+### Mixing Vocal (Premium)
 
-1. Tách vocal xong, bấm **Xử lý** ở hàng Vocal.
+1. Vào tab **Mixing Vocal**, chọn bài đang mở, bài đã tách trong thư viện, hoặc thả file vocal của bạn vào.
 2. Bật **De-noise** để giảm tiếng xì, ù và nhạc còn sót, **De-esser** để giảm tiếng S, X, CH chói.
-3. Chọn thể loại nhạc trong **Vocal Chain**.
-4. Bấm **Nghe vocal**, đổi **Gốc** và **Đã xử lý** để so sánh.
-5. Với Premium, chỉnh các thanh theo ý bạn rồi kéo nút **Kéo Vocal đã xử lý** vào Playlist.
+3. Chọn thể loại nhạc trong **Vocal Chain**, rồi chỉnh thêm các thanh nếu muốn.
+4. Bấm **Nghe**, đổi **Gốc** và **Đã xử lý** để so sánh.
+5. Kéo nút **Kéo Vocal đã xử lý** vào Playlist.
 
 ### Phân tích Melody
 
@@ -204,6 +214,19 @@ Quét lại bằng **Find installed plugins** và kiểm tra bạn đang dùng F
 </details>
 
 <details>
+<summary><b>FL Studio báo "There was a problem opening the plugin ETH.Chord"?</b></summary><br>
+
+**Windows:** bản 0.4.2 trở về trước không mở được trên Windows 10 đời cũ, bản 0.4.2 không mở được trên Windows bản N. Đóng FL Studio, tải bộ cài **Setup** mới nhất và cài đè lên.<br>
+**Mac:** FL Studio có thể đang chạy bằng Rosetta. Thoát FL Studio, vào **Finder > Ứng dụng**, bấm chuột phải vào **FL Studio > Lấy thông tin (Get Info)**, bỏ chọn **Mở bằng Rosetta (Open using Rosetta)** rồi mở lại. Lưu ý: plugin khác chỉ có bản Intel có thể không chạy khi tắt Rosetta.
+</details>
+
+<details>
+<summary><b>Không lưu được file MP3?</b></summary><br>
+
+Lưu MP3 chỉ có trên Windows. Windows bản N cần cài thêm **Media Feature Pack** của Microsoft, hoặc chọn WAV trong **Cài đặt > Hệ thống**.
+</details>
+
+<details>
 <summary><b>Plugin báo thiếu file tách nhạc?</b></summary><br>
 
 Chạy lại bộ cài **Setup**. Lỗi này cũng xảy ra khi bạn cài vào ổ rời mà chưa cắm ổ đó.
@@ -224,7 +247,7 @@ Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ t�
 <details>
 <summary><b>Plugin có cần mạng không?</b></summary><br>
 
-Không. Phân tích, tách nhạc và xử lý vocal chạy hoàn toàn trên máy bạn, kích hoạt Premium cũng không cần mạng. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+Không. Phân tích, tách nhạc và mixing vocal chạy hoàn toàn trên máy bạn, kích hoạt Premium cũng không cần mạng. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
 </details>
 
 <details>
