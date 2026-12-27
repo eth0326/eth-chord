@@ -26,6 +26,7 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Mixing vocal · Phân t
 | | |
 |---|---|
 | **Tìm hợp âm** | Thả bài hát vào để xem tempo, tone và hợp âm từng ô nhịp, chia thành phần Vocal (có lời) và Instrumental (không lời) |
+| **Link YouTube** | Dán link video, tối đa 20 phút, thay vì chọn file từ máy |
 | **Kiểu Piano và Guitar** | Kéo hợp âm cả bài, một phần, một ô, hoặc từ một ô đến hết bài thẳng vào FL Studio. Bật thêm **Bass tay trái** cho Piano, **Điệu quạt** cho Guitar |
 | **Nghe thử hợp âm** | Nghe riêng hợp âm hoặc nghe kèm bài hát, ngay trong plugin |
 | **Dán hợp âm** | Có sẵn hợp âm trên mạng thì dán cả lời và hợp âm vào, plugin tự xếp vào phần Vocal. Cần [Premium](#premium) |
@@ -36,6 +37,7 @@ Tìm hợp âm · Tách giọng hát và nhạc nền · Mixing vocal · Phân t
 | **Tạo Melody** | Vẽ nốt, gõ tên hợp âm hoặc mở file MIDI, plugin viết melody cho Sáo, Piano, Saxophone hoặc Violin |
 | **Thư viện** | Bài đã phân tích được lưu lại kèm tempo và tone, bấm vào là dùng ngay ở project khác |
 | **Hoàn tác** | Sửa nhầm thì nhấn Ctrl+Z hoặc nút mũi tên cạnh Cài đặt, lùi được nhiều bước |
+| **Vừa mọi màn hình** | Thu nhỏ cửa sổ rồi cuộn để xem phần bị khuất, hoặc đổi cỡ giao diện từ 60% đến 200% |
 | **Chạy trên máy bạn** | Không cần tài khoản, bài hát không bị gửi đi đâu |
 | **Tự cập nhật** | Có bản mới là plugin báo, bấm một nút để cập nhật |
 
@@ -145,7 +147,8 @@ Mở **[trang tải bản mới nhất](https://github.com/eth0326/eth-chord/rel
 
 ### Tìm hợp âm
 
-1. Vào tab **Hợp âm**, kéo file **mp3** hoặc **wav** thả vào. Bài dài tối đa 20 phút.
+1. Vào tab **Hợp âm**, kéo file **mp3**, **wav** hoặc **m4a** thả vào. Bài dài tối đa 20 phút.
+   Hoặc bấm **Dán link YouTube**, dán link video rồi bấm **Lấy nhạc**.
 2. Đặt tempo của FL Studio bằng tempo plugin hiện ra.
 3. Chọn **Piano** hoặc **Guitar**. Muốn dày hơn thì bật **Bass tay trái** hoặc **Điệu quạt**.
 4. Giữ chuột vào nút **Kéo hợp âm cả bài**, nút **Kéo hợp âm** của từng phần hoặc một ô hợp âm, rồi kéo vào FL Studio để lấy MIDI.
@@ -161,6 +164,11 @@ Máy nhận diện có thể sai, bạn sửa được ngay:
 - **Sửa nhầm:** nhấn **Ctrl+Z** hoặc nút mũi tên cạnh **Cài đặt**.
 
 **Dán hợp âm (Premium):** bấm **Dán hợp âm**, dán cả lời và hợp âm chép từ trang web, rồi bấm **Khớp với bài hát**. Ô viền vàng là chỗ chưa chắc, bạn nghe lại giúp.
+
+**Link YouTube:** lần đầu dùng, plugin tải thêm công cụ yt-dlp và QuickJS nên cần có mạng. Ở tab **Phân tích Melody** và **Mixing Vocal**, bấm vào tên bài ở trên cùng rồi chọn **Dán link YouTube**.
+
+> [!NOTE]
+> Chỉ lấy nhạc bạn được phép sử dụng. YouTube hay thay đổi nên có lúc không tải được, khi đó hãy thử lại sau hoặc dùng file mp3.
 
 ### Tách giọng hát và lấy Vocal Melody
 
@@ -221,6 +229,18 @@ Quét lại bằng **Find installed plugins** và kiểm tra bạn đang dùng F
 </details>
 
 <details>
+<summary><b>Cửa sổ plugin to hơn màn hình?</b></summary><br>
+
+Bấm nút **100%** cạnh nút hoàn tác và chọn **Vừa màn hình**, hoặc kéo góc dưới bên phải để thu nhỏ cửa sổ rồi cuộn để xem phần bị khuất. Giữ **Shift** khi lăn chuột để cuộn ngang.
+</details>
+
+<details>
+<summary><b>Không lấy được nhạc từ YouTube?</b></summary><br>
+
+Kiểm tra mạng, và video không ở chế độ riêng tư, không giới hạn tuổi, không dài quá 20 phút. YouTube vừa thay đổi thì plugin tự tải công cụ mới, bạn thử lại sau hoặc dùng file mp3.
+</details>
+
+<details>
 <summary><b>Không lưu được file MP3?</b></summary><br>
 
 Lưu MP3 chỉ có trên Windows. Windows bản N cần cài thêm **Media Feature Pack** của Microsoft, hoặc chọn WAV trong **Cài đặt > Hệ thống**.
@@ -247,7 +267,7 @@ Chạy lại bộ cài **Setup** và chọn thư mục khác. Phần cũ sẽ t�
 <details>
 <summary><b>Plugin có cần mạng không?</b></summary><br>
 
-Không. Phân tích, tách nhạc và mixing vocal chạy hoàn toàn trên máy bạn, kích hoạt Premium cũng không cần mạng. Plugin chỉ dùng mạng để kiểm tra và tải bản mới từ GitHub.
+Không. Phân tích, tách nhạc và mixing vocal chạy hoàn toàn trên máy bạn, kích hoạt Premium cũng không cần mạng. Plugin chỉ dùng mạng để kiểm tra, tải bản mới từ GitHub và khi bạn dán link YouTube.
 </details>
 
 <details>
